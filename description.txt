@@ -1,0 +1,250 @@
+Build a small but complete project: Student Course Portal.
+
+It is good for Laravel practice because it covers CRUD, auth, relationships, validation, search, dashboards, and basic roles.
+
+Project Idea
+
+A portal where:
+
+Admin manages students, teachers, courses, categories, and enrollments
+Students can register/login, view courses, enroll, and see their profile
+Teachers can view assigned courses and enrolled students
+Main Models / Tables
+
+You can build these:
+
+users
+roles
+students
+teachers
+categories
+courses
+enrollments
+lessons or course_materials
+payments optional
+notifications optional
+Suggested relationships:
+
+One category has many courses
+One teacher has many courses
+Many students belong to many courses through enrollments
+Pages To Build
+
+A practical version would be around 12 to 16 pages.
+
+Home Page
+Required items:
+Navbar
+Hero section
+Featured courses
+Categories section
+About section
+Testimonials
+Footer
+Login/Register buttons
+Register Page
+Required items:
+Name
+Email
+Password
+Confirm password
+Role select: student or teacher
+Submit button
+Login link
+Login Page
+Required items:
+Email
+Password
+Remember me
+Login button
+Forgot password link
+Student Dashboard
+Required items:
+Welcome card
+Total enrolled courses
+Ongoing courses
+Completed courses
+Recent notifications
+Profile shortcut
+Teacher Dashboard
+Required items:
+Assigned courses count
+Total students count
+Course list
+Recent enrollments
+Profile shortcut
+Admin Dashboard
+Required items:
+Total students
+Total teachers
+Total courses
+Total enrollments
+Recent users
+Recent courses
+Quick action buttons
+Course List Page
+Required items:
+Search bar
+Category filter
+Teacher filter
+Price/free filter
+Course cards
+Pagination
+Each course card should show:
+
+Course image
+Title
+Short description
+Teacher name
+Category
+Price
+Enroll/View button
+Course Detail Page
+Required items:
+Course banner/image
+Title
+Description
+Teacher info
+Category
+Duration
+Lessons count
+Price
+Enroll button
+List of lessons/materials
+Reviews section optional
+Student Profile Page
+Required items:
+Profile photo
+Name
+Email
+Phone
+Address
+Date of birth
+Edit profile button
+Password change option
+Teacher Profile Page
+Required items:
+Profile photo
+Name
+Email
+Qualification
+Expertise
+Assigned courses
+Edit profile button
+Manage Categories Page Admin
+Required items:
+Add category form
+Category table
+Edit button
+Delete button
+Search category
+Manage Courses Page Admin
+Required items:
+Add course button
+Course table
+Search course
+Filter by category
+Filter by teacher
+Edit/Delete/View actions
+Course form fields:
+
+Title
+Slug
+Category
+Teacher
+Description
+Duration
+Price
+Thumbnail image
+Status active/inactive
+Manage Students Page Admin
+Required items:
+Student table
+Search
+View profile
+Edit
+Delete
+Enrollment count
+Manage Teachers Page Admin
+Required items:
+Teacher table
+Search
+View profile
+Edit
+Delete
+Assigned courses count
+Enrollments Page
+Required items:
+Student name
+Course name
+Enrollment date
+Status
+Payment status optional
+Cancel enrollment option
+Contact / About Page
+Required items:
+About portal
+Mission
+Contact form
+Email
+Phone
+Address
+Social links
+Best Features To Practice In Laravel
+
+Implement these features:
+
+Authentication
+Role-based access: admin, teacher, student
+CRUD operations
+Form validation
+File upload for profile photos/course thumbnails
+Search and filters
+Pagination
+Eloquent relationships
+Middleware
+Flash messages
+Dashboard statistics
+Seeder and factory data
+Recommended Build Order
+
+Build in this order:
+
+Auth
+Roles
+Home page
+Categories CRUD
+Teachers CRUD
+Students CRUD
+Courses CRUD
+Enrollments
+Dashboards
+Profile pages
+Search and filters
+Optional extras
+If You Want a Smaller Version
+Make only these 8 pages first:
+
+Home
+Register
+Login
+Student dashboard
+Admin dashboard
+Course list
+Course detail
+Manage courses
+Optional Advanced Features
+After basic project:
+
+Course progress tracking
+Email notifications
+Payment integration
+Certificate generation
+Reviews and ratings
+REST API
+Admin charts
+If you want, I can now give you:
+
+full database schema,
+page-by-page UI structure,
+Laravel folder/model/controller plan for this project.
